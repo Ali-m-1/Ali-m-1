@@ -16,6 +16,7 @@ Through academic and personal projects, I enjoy exploring these fields, developi
   <a href="https://pandas.pydata.org/docs/" title="Pandas"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/pandas-dark.svg"><img src="./assets/skills/pandas.svg" alt="Pandas" title="Pandas" width="40" height="40"></picture></a>&nbsp;&nbsp;
   <a href="https://numpy.org/doc/" title="NumPy"><img src="./assets/skills/numpy.svg" alt="NumPy" title="NumPy" width="40" height="40"></a>&nbsp;&nbsp;
   <a href="https://scikit-learn.org/stable/documentation.html" title="Scikit-learn"><img src="./assets/skills/scikit-learn.svg" alt="Scikit-learn" title="Scikit-learn" width="40" height="40"></a>&nbsp;&nbsp;
+  <a href="https://github.com/ggml-org/llama.cpp" title="llama.cpp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/llama-cpp-dark.svg"><img src="./assets/skills/llama-cpp.svg" alt="llama.cpp" title="llama.cpp" width="40" height="40"></picture></a>&nbsp;&nbsp;
   <a href="https://www.postgresql.org/docs/current/sql.html" title="SQL"><img src="./assets/skills/sql.svg" alt="SQL" title="SQL" width="40" height="40"></a>&nbsp;&nbsp;
   <a href="https://sqlite.org/docs.html" title="SQLite"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/sqlite-dark.svg"><img src="./assets/skills/sqlite.svg" alt="SQLite" title="SQLite" width="40" height="40"></picture></a>&nbsp;&nbsp;
   <a href="https://docs.jupyter.org/en/latest/" title="Jupyter"><img src="./assets/skills/jupyter.svg" alt="Jupyter" title="Jupyter" width="40" height="40"></a>&nbsp;&nbsp;
@@ -52,10 +53,16 @@ Through academic and personal projects, I enjoy exploring these fields, developi
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Ali-m-1/local_ai_experiment"><img src="./assets/projects/local-ai-experiment.svg" alt="Local AI Experiment — Benchmark small language models on an everyday laptop. Project illustration; open repository." width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/Ali-m-1/When-ML-fails"><img src="./assets/projects/when-ml-fails.svg" alt="When ML Fails — Diagnose temporal shortcuts and class imbalance in purchase prediction. Project illustration; open repository." width="100%"></a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/TStephB/Green-Cloud"><img src="./assets/projects/green-cloud.svg" alt="Green Cloud — Explore sensor monitoring and ML-based cooling for a mini data center. Project illustration; open repository." width="100%"></a>
     </td>
+    <td width="50%"></td>
   </tr>
 </table>

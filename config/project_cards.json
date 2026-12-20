@@ -44,6 +44,28 @@
     "image": "assets/projects/visuals/contract-creator-cover.png"
   },
   {
+    "slug": "local-ai-experiment",
+    "title": "Local AI Experiment",
+    "category": "On-device AI",
+    "repository_url": "https://github.com/Ali-m-1/local_ai_experiment",
+    "description": "Benchmark small language models on an everyday laptop.",
+    "technologies": [
+      {
+        "name": "Python",
+        "icon": "assets/skills/python.svg"
+      },
+      {
+        "name": "llama.cpp",
+        "icon": "assets/skills/llama-cpp-dark.svg"
+      },
+      {
+        "name": "PyCharm",
+        "icon": "assets/skills/pycharm.svg"
+      }
+    ],
+    "image": "assets/projects/visuals/local-ai-experiment-cove.png"
+  },
+  {
     "slug": "when-ml-fails",
     "title": "When ML Fails",
     "category": "Machine learning",
