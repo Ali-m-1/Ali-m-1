@@ -44,6 +44,24 @@
     "image": "assets/projects/visuals/contract-creator-cover.png"
   },
   {
+    "slug": "north-africa-economy",
+    "title": "North Africa Economy",
+    "category": "Power BI dashboard",
+    "repository_url": "https://github.com/Ali-m-1/norh-africa-economy",
+    "description": "Compare GDP growth, credit and youth unemployment across six countries from 2000 to 2024.",
+    "technologies": [
+      {
+        "name": "Power BI",
+        "icon": "assets/skills/power-bi.svg"
+      },
+      {
+        "name": "Power Query",
+        "icon": "assets/skills/power-query.svg"
+      }
+    ],
+    "image": "assets/projects/visuals/north-africa-economy-cover.png"
+  },
+  {
     "slug": "local-ai-experiment",
     "title": "Local AI Experiment",
     "category": "On-device AI",

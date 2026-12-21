@@ -53,16 +53,18 @@ Through academic and personal projects, I enjoy exploring these fields, developi
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Ali-m-1/local_ai_experiment"><img src="./assets/projects/local-ai-experiment.svg" alt="Local AI Experiment — Benchmark small language models on an everyday laptop. Project illustration; open repository." width="100%"></a>
+      <a href="https://github.com/Ali-m-1/norh-africa-economy"><img src="./assets/projects/north-africa-economy.svg" alt="North Africa Economy — Compare GDP growth, credit and youth unemployment across six countries from 2000 to 2024. Power BI dashboard illustration; open repository." width="100%"></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Ali-m-1/When-ML-fails"><img src="./assets/projects/when-ml-fails.svg" alt="When ML Fails — Diagnose temporal shortcuts and class imbalance in purchase prediction. Project illustration; open repository." width="100%"></a>
+      <a href="https://github.com/Ali-m-1/local_ai_experiment"><img src="./assets/projects/local-ai-experiment.svg" alt="Local AI Experiment — Benchmark small language models on an everyday laptop. Project illustration; open repository." width="100%"></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/Ali-m-1/When-ML-fails"><img src="./assets/projects/when-ml-fails.svg" alt="When ML Fails — Diagnose temporal shortcuts and class imbalance in purchase prediction. Project illustration; open repository." width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/TStephB/Green-Cloud"><img src="./assets/projects/green-cloud.svg" alt="Green Cloud — Explore sensor monitoring and ML-based cooling for a mini data center. Project illustration; open repository." width="100%"></a>
     </td>
-    <td width="50%"></td>
   </tr>
 </table>
